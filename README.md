@@ -38,7 +38,7 @@ Total: **264,484** lines of code across **853** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,463 · **Forks**: 441 · **Open issues**: 261 · **Contributors**: 49
+- **Stars**: 7,464 · **Forks**: 441 · **Open issues**: 261 · **Contributors**: 49
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **264,484** lines of code across **853** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 1 | 1 | 1 | 0 | 1 | 2 |
-| 90d | 2026-09-03 | 2 | 1 | 1 | 0 | 1 | 2 |
-| last180d | 2026-06-05 | 2 | 2 | 3 | 0 | 3 | 4 |
-| 360d | 2025-12-07 | 3 | 2 | 3 | 1 | 5 | 11 |
-| last720d | 2024-12-12 | 7 | 3 | 4 | 6 | 9 | 32 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 1 | 1 | 0 | 1 | 2 |
+| 90d | 2026-09-05 | 1 | 1 | 1 | 0 | 1 | 2 |
+| last180d | 2026-06-07 | 2 | 2 | 3 | 0 | 3 | 4 |
+| 360d | 2025-12-09 | 3 | 2 | 3 | 1 | 5 | 11 |
+| last720d | 2024-12-14 | 7 | 3 | 4 | 6 | 9 | 32 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for k3sup lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:27:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:20:06Z._
