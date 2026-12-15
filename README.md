@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.13.14` (2026-10-23)
-- **Last commit**: 2026-10-23
+- **Last commit**: 2026-12-15
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 7,466 · **Forks**: 432 · **Open issues**: 260 · **Contributors**: 49
+- **Stars**: 7,468 · **Forks**: 432 · **Open issues**: 260 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 134 · **Merged PRs**: 123 · **Open PRs**: 10 · **Closed issues**: 237 · **Open issues**: 23 · **Commits**: 471
+- **Releases**: 134 · **Merged PRs**: 124 · **Open PRs**: 10 · **Closed issues**: 237 · **Open issues**: 23 · **Commits**: 472
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 1 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-15 | 1 | 1 | 1 | 0 | 0 | 2 |
-| last180d | 2026-06-17 | 2 | 2 | 3 | 0 | 1 | 4 |
-| 360d | 2025-12-19 | 3 | 2 | 3 | 1 | 4 | 11 |
-| last720d | 2024-12-24 | 7 | 3 | 4 | 6 | 8 | 32 |
+| 30d | 2026-11-15 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-16 | 1 | 2 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-16 | 1 | 2 | 1 | 0 | 0 | 3 |
+| last180d | 2026-06-18 | 2 | 3 | 3 | 0 | 1 | 5 |
+| 360d | 2025-12-20 | 3 | 3 | 3 | 1 | 4 | 12 |
+| last720d | 2024-12-25 | 7 | 4 | 4 | 6 | 8 | 33 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for k3sup lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:17:19Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:49:54Z._
