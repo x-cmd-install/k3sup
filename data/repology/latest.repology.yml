@@ -169,12 +169,24 @@
     - github@une-pause-cafe.fr
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: k3sup
+  visiblename: k3sup
+  version: 0.13.14
+  origversion: null
+  status: newest
+  summary: Bootstrap Kubernetes with k3s over SSH
+  maintainers:
+    - welteki@pm.me
+    - github@une-pause-cafe.fr
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: k3sup
   visiblename: k3sup
-  version: 0.13.13
+  version: 0.13.14
   origversion: null
-  status: outdated
+  status: newest
   summary: Bootstrap Kubernetes with k3s over SSH
   maintainers:
     - welteki@pm.me
@@ -190,7 +202,7 @@
     - k3sup-debugsource
   visiblename: k3sup
   version: 0.13.14
-  origversion: 0.13.14-1.1
+  origversion: 0.13.14-1.2
   status: newest
   summary: Bootstrap Kubernetes with k3s over SSH < 1 min
   licenses:
