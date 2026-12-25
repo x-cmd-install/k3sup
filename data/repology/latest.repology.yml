@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: k3sup
+  binname: k3sup
+  visiblename: k3sup
+  version: 0.13.12
+  origversion: 0.13.12-1
+  status: outdated
+  summary: A tool to bootstrap K3s over SSH in < 60s
+  maintainers:
+    - premyslbartosova@aur
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: k3sup
@@ -48,18 +60,6 @@
   summary: Zsh completions for k3sup
   maintainers:
     - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: aur
-  srcname: k3sup
-  binname: k3sup
-  visiblename: k3sup
-  version: 0.13.12
-  origversion: 0.13.12-1
-  status: outdated
-  summary: A tool to bootstrap K3s over SSH in < 60s
-  maintainers:
-    - premyslbartosova@aur
   licenses:
     - MIT
 - repo: aur
@@ -216,5 +216,29 @@
   version: 0.13.14
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: k3sup
+  binname: k3sup
+  visiblename: k3sup
+  version: 0.13.12
+  origversion: 0.13.12-1
+  status: outdated
+  summary: A tool to bootstrap K3s over SSH in < 60s
+  maintainers:
+    - premyslbartosova@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: k3sup-bin
+  binname: k3sup-bin
+  visiblename: k3sup-bin
+  version: 0.12.8
+  origversion: 1:0.12.8-1
+  status: outdated
+  summary: k3sup is a light-weight utility to get from zero to KUBECONFIG with k3s on any local or remote VM.
+  maintainers:
+    - fallback-mnt-vaur@repology
   licenses:
     - MIT
