@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,469 · **Forks**: 431 · **Open issues**: 260 · **Contributors**: 49
+- **Stars**: 7,470 · **Forks**: 431 · **Open issues**: 260 · **Contributors**: 49
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-30 | 1 | 2 | 1 | 0 | 0 | 3 |
-| last180d | 2026-07-02 | 2 | 3 | 3 | 0 | 1 | 5 |
-| 360d | 2026-01-03 | 3 | 3 | 3 | 1 | 4 | 12 |
-| last720d | 2025-01-08 | 7 | 4 | 4 | 5 | 8 | 33 |
+| 30d | 2026-11-30 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-10-01 | 1 | 2 | 1 | 0 | 0 | 3 |
+| last180d | 2026-07-03 | 2 | 3 | 3 | 0 | 1 | 5 |
+| 360d | 2026-01-04 | 3 | 3 | 3 | 1 | 4 | 12 |
+| last720d | 2025-01-09 | 7 | 4 | 4 | 5 | 8 | 33 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for k3sup lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:36:21Z._
