@@ -26,13 +26,13 @@ Total: **264,484** lines of code across **853** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **2.9 / 10**
+Overall score: **3 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
+- **Code-Review** (1/10) — Found 3/28 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-10-02 | 1 | 2 | 1 | 0 | 0 | 3 |
-| last180d | 2026-07-04 | 2 | 3 | 3 | 0 | 1 | 5 |
-| 360d | 2026-01-05 | 3 | 3 | 3 | 1 | 4 | 12 |
-| last720d | 2025-01-10 | 7 | 4 | 4 | 5 | 8 | 33 |
+| 30d | 2026-12-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-10-03 | 1 | 2 | 1 | 0 | 0 | 3 |
+| last180d | 2026-07-05 | 2 | 3 | 3 | 0 | 1 | 5 |
+| 360d | 2026-01-06 | 3 | 3 | 3 | 1 | 4 | 12 |
+| last720d | 2025-01-11 | 7 | 4 | 4 | 5 | 8 | 33 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for k3sup lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:29:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:59:58Z._

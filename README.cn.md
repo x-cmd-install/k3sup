@@ -26,13 +26,13 @@ x install k3sup
 
 ## OpenSSF Scorecard 评分
 
-总评分: **2.9 / 10**
+总评分: **3 / 10**
 
 评分最低的几项:
 
-- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
+- **Code-Review** (1/10) — Found 3/28 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -58,12 +58,12 @@ x install k3sup
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-10-02 | 1 | 2 | 1 | 0 | 0 | 3 |
-| last180d | 2026-07-04 | 2 | 3 | 3 | 0 | 1 | 5 |
-| 360d | 2026-01-05 | 3 | 3 | 3 | 1 | 4 | 12 |
-| last720d | 2025-01-10 | 7 | 4 | 4 | 5 | 8 | 33 |
+| 30d | 2026-12-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-10-03 | 1 | 2 | 1 | 0 | 0 | 3 |
+| last180d | 2026-07-05 | 2 | 3 | 3 | 0 | 1 | 5 |
+| 360d | 2026-01-06 | 3 | 3 | 3 | 1 | 4 | 12 |
+| last720d | 2025-01-11 | 7 | 4 | 4 | 5 | 8 | 33 |
 
 ## Release 资产
 
@@ -102,4 +102,4 @@ k3sup 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:29:36Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:59:59Z._
